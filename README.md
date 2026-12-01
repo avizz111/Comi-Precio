@@ -16,8 +16,6 @@ proyecto/
 │   ├── recetas.html       # Catálogo y detalle de recetas
 │   ├── login.html         # Inicio de sesión
 │   └── admin.html         # Panel de administración
-├── img/
-│   └── comestibles.png    # Recursos gráficos del proyecto
 └── js/
     ├── api.js             # Consumo y carga de datos desde los archivos JSON
     └── funcionalidad.js   # Lógica de la interfaz, renderizado y eventos
