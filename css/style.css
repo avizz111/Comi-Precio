@@ -1,0 +1,457 @@
+html,
+body {
+  background-color: #f5f7f6;
+  color: #1e292b;
+  transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+.navbar,
+footer,
+header.bg-light,
+.bg-white {
+  background-color: #ffffff;
+  color: #1e292b;
+  border-color: #e2e8e5;
+}
+
+.navbar-brand {
+  color: #1e292b;
+}
+
+.card,
+.card-header,
+.card-footer,
+#detalleReceta {
+  background-color: #ffffff;
+  color: #1e292b;
+  border-color: #e2e8e5;
+  border-radius: 16px;
+  box-shadow: 6px 6px 14px rgba(163, 177, 170, 0.35), -6px -6px 14px #ffffff;
+}
+
+.form-control,
+.form-select {
+  background-color: #eef2f0;
+  color: #1e292b;
+  border: 1px solid #e2e8e5;
+  border-radius: 10px;
+  box-shadow: inset 4px 4px 9px rgba(163, 177, 170, 0.35), inset -4px -4px 9px #ffffff;
+}
+
+.form-control::placeholder {
+  color: #5c6b6e;
+}
+
+.form-control:focus,
+.form-select:focus {
+  background-color: #eef2f0;
+  color: #1e292b;
+  border-color: #68d391;
+  box-shadow: inset 4px 4px 9px rgba(163, 177, 170, 0.35), inset -4px -4px 9px #ffffff, 0 0 0 3px rgba(104, 211, 145, 0.25);
+}
+
+.btn-verde,
+#btnLogin,
+#btnGuardar {
+  background-color: #68d391;
+  border-color: #68d391;
+  color: #144326;
+  font-weight: 600;
+  border-radius: 10px;
+  box-shadow: 4px 4px 9px rgba(163, 177, 170, 0.35), -4px -4px 9px #ffffff;
+}
+
+.btn-verde:hover,
+#btnLogin:hover,
+#btnGuardar:hover {
+  background-color: #48bb78;
+  border-color: #48bb78;
+  color: #144326;
+}
+
+.btn-verde:active,
+#btnLogin:active,
+#btnGuardar:active {
+  transform: scale(0.98);
+  box-shadow: inset 4px 4px 9px rgba(163, 177, 170, 0.35), inset -4px -4px 9px #ffffff;
+}
+
+.btn-outline-secondary,
+.btn-outline-dark,
+.btn-categoria {
+  background-color: #ffffff;
+  color: #1e292b;
+  border: 1px solid #e2e8e5;
+  border-radius: 10px;
+  box-shadow: 4px 4px 9px rgba(163, 177, 170, 0.35), -4px -4px 9px #ffffff;
+}
+
+.btn-outline-secondary:hover,
+.btn-outline-dark:hover,
+.btn-categoria:hover {
+  background-color: #e6f9ed;
+  color: #144326;
+  border-color: #68d391;
+}
+
+.btn-categoria.active {
+  background-color: #68d391;
+  color: #144326;
+  border-color: #68d391;
+  font-weight: 600;
+  box-shadow: inset 4px 4px 9px rgba(163, 177, 170, 0.35), inset -4px -4px 9px #ffffff;
+}
+
+.btn-editar {
+  background-color: #3b82f6;
+  border-color: #3b82f6;
+  color: #ffffff;
+  border-radius: 8px;
+  box-shadow: 4px 4px 9px rgba(163, 177, 170, 0.35), -4px -4px 9px #ffffff;
+}
+
+.btn-editar:hover {
+  background-color: #2563eb;
+  border-color: #2563eb;
+  color: #ffffff;
+}
+
+.btn-eliminar {
+  background-color: #ef4444;
+  border-color: #ef4444;
+  color: #ffffff;
+  border-radius: 8px;
+  box-shadow: 4px 4px 9px rgba(163, 177, 170, 0.35), -4px -4px 9px #ffffff;
+}
+
+.btn-eliminar:hover {
+  background-color: #dc2626;
+  border-color: #dc2626;
+  color: #ffffff;
+}
+
+.card-platillo {
+  background-color: #ffffff;
+  border: 1px solid #e2e8e5;
+  border-radius: 16px;
+  box-shadow: 6px 6px 14px rgba(163, 177, 170, 0.35), -6px -6px 14px #ffffff;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card-platillo:hover {
+  transform: translateY(-3px);
+}
+
+#detalleReceta .bg-light,
+#detalleReceta .list-group-item {
+  background-color: #eef2f0;
+  color: #1e292b;
+  border-color: #e2e8e5;
+}
+
+.badge.bg-secondary,
+.badge.bg-success {
+  background-color: #e6f9ed;
+  color: #144326;
+  border: 1px solid #68d391;
+}
+
+.table {
+  color: #1e292b;
+  border-color: #e2e8e5;
+}
+
+.table thead th,
+.table-light th,
+.table-light td {
+  background-color: #eef2f0;
+  color: #5c6b6e;
+  font-weight: 600;
+  border-color: #e2e8e5;
+}
+
+.table tbody tr,
+.table tbody td {
+  background-color: #ffffff;
+  color: #1e292b;
+  border-color: #e2e8e5;
+}
+
+.table tbody tr:hover td {
+  background-color: #e6f9ed;
+  color: #144326;
+}
+
+html[data-theme="dark"],
+html[data-theme="dark"] body,
+html[data-theme="dark"] .bg-light,
+html[data-theme="dark"] .bg-white,
+html[data-theme="dark"] main {
+  background-color: #141817;
+  color: #edf2f0;
+}
+
+html[data-theme="dark"] .navbar,
+html[data-theme="dark"] footer,
+html[data-theme="dark"] header.bg-light,
+html[data-theme="dark"] .card,
+html[data-theme="dark"] .card-header,
+html[data-theme="dark"] .card-footer,
+html[data-theme="dark"] #detalleReceta {
+  background-color: #1c2220;
+  color: #edf2f0;
+  border-color: #2b3330;
+  box-shadow: 6px 6px 14px rgba(0, 0, 0, 0.55), -4px -4px 12px rgba(255, 255, 255, 0.03);
+}
+
+html[data-theme="dark"] .navbar-brand,
+html[data-theme="dark"] #recetaPrecio,
+html[data-theme="dark"] .text-dark {
+  color: #edf2f0;
+}
+
+html[data-theme="dark"] .text-muted {
+  color: #9aa8a4;
+}
+
+html[data-theme="dark"] .form-control,
+html[data-theme="dark"] .form-select {
+  background-color: #161b19;
+  color: #edf2f0;
+  border: 1px solid #2b3330;
+  box-shadow: inset 4px 4px 9px rgba(0, 0, 0, 0.55), inset -3px -3px 8px rgba(255, 255, 255, 0.03);
+}
+
+html[data-theme="dark"] .form-control::placeholder {
+  color: #9aa8a4;
+}
+
+html[data-theme="dark"] .form-control:focus,
+html[data-theme="dark"] .form-select:focus {
+  background-color: #161b19;
+  color: #edf2f0;
+  border-color: #58c984;
+  box-shadow: inset 4px 4px 9px rgba(0, 0, 0, 0.55), 0 0 0 3px rgba(88, 201, 132, 0.25);
+}
+
+html[data-theme="dark"] .btn-verde,
+html[data-theme="dark"] #btnLogin,
+html[data-theme="dark"] #btnGuardar {
+  background-color: #58c984;
+  border-color: #58c984;
+  color: #0f291a;
+  box-shadow: 4px 4px 8px rgba(0, 0, 0, 0.55), -3px -3px 8px rgba(255, 255, 255, 0.03);
+}
+
+html[data-theme="dark"] .btn-verde:hover,
+html[data-theme="dark"] #btnLogin:hover,
+html[data-theme="dark"] #btnGuardar:hover {
+  background-color: #42b36e;
+  border-color: #42b36e;
+  color: #0f291a;
+}
+
+html[data-theme="dark"] .btn-outline-secondary,
+html[data-theme="dark"] .btn-outline-dark,
+html[data-theme="dark"] .btn-categoria {
+  background-color: #1c2220;
+  color: #edf2f0;
+  border: 1px solid #2b3330;
+  box-shadow: 4px 4px 8px rgba(0, 0, 0, 0.55), -3px -3px 8px rgba(255, 255, 255, 0.03);
+}
+
+html[data-theme="dark"] .btn-outline-secondary:hover,
+html[data-theme="dark"] .btn-outline-dark:hover,
+html[data-theme="dark"] .btn-categoria:hover {
+  background-color: #1d3627;
+  color: #9ef0be;
+  border-color: #58c984;
+}
+
+html[data-theme="dark"] .btn-categoria.active {
+  background-color: #58c984;
+  color: #0f291a;
+  border-color: #58c984;
+}
+
+html[data-theme="dark"] .btn-editar {
+  background-color: #3b82f6;
+  border-color: #3b82f6;
+  color: #ffffff;
+  box-shadow: 4px 4px 8px rgba(0, 0, 0, 0.55);
+}
+
+html[data-theme="dark"] .btn-editar:hover {
+  background-color: #60a5fa;
+  border-color: #60a5fa;
+  color: #ffffff;
+}
+
+html[data-theme="dark"] .btn-eliminar {
+  background-color: #ef4444;
+  border-color: #ef4444;
+  color: #ffffff;
+  box-shadow: 4px 4px 8px rgba(0, 0, 0, 0.55);
+}
+
+html[data-theme="dark"] .btn-eliminar:hover {
+  background-color: #f87171;
+  border-color: #f87171;
+  color: #ffffff;
+}
+
+html[data-theme="dark"] .card-platillo {
+  background-color: #1c2220;
+  border: 1px solid #2b3330;
+  box-shadow: 6px 6px 14px rgba(0, 0, 0, 0.55), -4px -4px 12px rgba(255, 255, 255, 0.03);
+}
+
+html[data-theme="dark"] #detalleReceta .bg-light,
+html[data-theme="dark"] #detalleReceta .list-group-item {
+  background-color: #161b19;
+  color: #edf2f0;
+  border-color: #2b3330;
+}
+
+html[data-theme="dark"] .badge.bg-secondary,
+html[data-theme="dark"] .badge.bg-success {
+  background-color: #1d3627;
+  color: #9ef0be;
+  border: 1px solid #58c984;
+}
+
+html[data-theme="dark"] .table,
+html[data-theme="dark"] .table tbody tr,
+html[data-theme="dark"] .table tbody td {
+  background-color: #161b19;
+  color: #edf2f0;
+  border-color: #2b3330;
+}
+
+html[data-theme="dark"] .table thead th,
+html[data-theme="dark"] .table-light th,
+html[data-theme="dark"] .table-light td {
+  background-color: #222927;
+  color: #c7d4cf;
+  border-color: #2b3330;
+}
+
+html[data-theme="dark"] .table tbody tr:hover td {
+  background-color: #1d3627;
+  color: #9ef0be;
+}
+
+/* ===== Correcciones modo oscuro (Bootstrap usa !important en estas clases) ===== */
+html[data-theme="dark"] {
+  --bs-border-color: #2b3330;
+  --bs-body-bg: #141817;
+  --bs-body-color: #edf2f0;
+  --bs-secondary-color: #9aa8a4;
+}
+
+html[data-theme="dark"] body,
+html[data-theme="dark"] body.bg-light {
+  background-color: #141817 !important;
+  color: #edf2f0 !important;
+}
+
+html[data-theme="dark"] .bg-white,
+html[data-theme="dark"] .navbar.bg-white,
+html[data-theme="dark"] .card-header.bg-white {
+  background-color: #1c2220 !important;
+  color: #edf2f0 !important;
+}
+
+html[data-theme="dark"] .bg-light,
+html[data-theme="dark"] header.bg-light {
+  background-color: #1c2220 !important;
+  color: #edf2f0 !important;
+}
+
+html[data-theme="dark"] #detalleReceta .bg-light {
+  background-color: #161b19 !important;
+}
+
+html[data-theme="dark"] .text-dark,
+html[data-theme="dark"] .navbar-brand,
+html[data-theme="dark"] .form-label,
+html[data-theme="dark"] h1,
+html[data-theme="dark"] h2,
+html[data-theme="dark"] h3,
+html[data-theme="dark"] h4,
+html[data-theme="dark"] h5,
+html[data-theme="dark"] h6 {
+  color: #edf2f0 !important;
+}
+
+html[data-theme="dark"] .text-muted,
+html[data-theme="dark"] .image-credit {
+  color: #9aa8a4 !important;
+}
+
+html[data-theme="dark"] a:not(.btn):not(.navbar-brand) {
+  color: #9ef0be;
+}
+
+html[data-theme="dark"] .border,
+html[data-theme="dark"] .border-top,
+html[data-theme="dark"] .border-bottom {
+  border-color: #2b3330 !important;
+}
+
+html[data-theme="dark"] .table-striped > tbody > tr:nth-of-type(odd) > * {
+  background-color: #1a201e;
+  color: #edf2f0;
+  --bs-table-bg-type: transparent;
+}
+
+html[data-theme="dark"] .alert-warning {
+  background-color: #3a3016;
+  color: #f5e3a1;
+  border-color: #5c4b1c;
+}
+
+/* ===== Carrusel de platillos por categoría ===== */
+.carrusel-platillos .carrusel-img {
+  height: 220px;
+  max-width: 100%;
+  object-fit: contain;
+  border-radius: 12px;
+}
+
+.carrusel-platillos .carrusel-desc {
+  max-width: 55ch;
+}
+
+.carrusel-platillos .carousel-control-prev-icon,
+.carrusel-platillos .carousel-control-next-icon {
+  width: 2.5rem;
+  height: 2.5rem;
+  background-color: rgba(30, 41, 43, 0.75);
+  background-size: 50%;
+  border-radius: 50%;
+}
+
+.carrusel-platillos .carousel-indicators [data-bs-target] {
+  background-color: #68d391;
+  height: 4px;
+}
+
+html[data-theme="dark"] .carrusel-platillos .carousel-indicators [data-bs-target] {
+  background-color: #58c984;
+}
+
+.foto-perfil {
+  width: 44px;
+  height: 44px;
+  object-fit: cover;
+  border-radius: 50%;
+  background-color: #e6f9ed;
+  border: 2px solid #68d391;
+  box-shadow: 3px 3px 8px rgba(163, 177, 170, 0.35), -3px -3px 8px #ffffff;
+}
+
+html[data-theme="dark"] .foto-perfil {
+  border-color: #58c984;
+  box-shadow: 3px 3px 8px rgba(0, 0, 0, 0.55), -2px -2px 6px rgba(255, 255, 255, 0.03);
+}

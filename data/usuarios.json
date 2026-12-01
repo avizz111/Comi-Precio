@@ -1,0 +1,88 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "username": "camila.mendoza",
+      "password": "camila.mendopass",
+      "firstName": "Camila",
+      "lastName": "Mendoza",
+      "role": "admin",
+      "turno": "Matutino",
+      "area": "Administración y Menú",
+      "activo": true,
+      "image": "https://cdn-icons-png.flaticon.com/512/4140/4140047.png"
+    },
+    {
+      "id": 2,
+      "username": "mateo.salazar",
+      "password": "mateo.salazpass",
+      "firstName": "Mateo",
+      "lastName": "Salazar",
+      "role": "cocina",
+      "turno": "Matutino",
+      "area": "Cocina Caliente",
+      "activo": true,
+      "image": "https://cdn-icons-png.flaticon.com/512/1830/1830839.png"
+    },
+    {
+      "id": 3,
+      "username": "valeria.ortiz",
+      "password": "valeria.ortipass",
+      "firstName": "Valeria",
+      "lastName": "Ortiz",
+      "role": "editor",
+      "turno": "Vespertino",
+      "area": "Recetas y Carta",
+      "activo": true,
+      "image": "https://cdn-icons-png.flaticon.com/512/4140/4140048.png"
+    },
+    {
+      "id": 4,
+      "username": "diego.navarro",
+      "password": "diego.navarpass",
+      "firstName": "Diego",
+      "lastName": "Navarro",
+      "role": "cocina",
+      "turno": "Vespertino",
+      "area": "Preparación y Cortes",
+      "activo": true,
+      "image": "https://cdn-icons-png.flaticon.com/512/4140/4140037.png"
+    },
+    {
+      "id": 5,
+      "username": "sofia.castro",
+      "password": "sofia.castropass",
+      "firstName": "Sofía",
+      "lastName": "Castro",
+      "role": "editor",
+      "turno": "Matutino",
+      "area": "Antojitos y Postres",
+      "activo": true,
+      "image": "https://cdn-icons-png.flaticon.com/512/4140/4140051.png"
+    },
+    {
+      "id": 6,
+      "username": "tomas.herrera",
+      "password": "tomas.herrerpass",
+      "firstName": "Tomás",
+      "lastName": "Herrera",
+      "role": "inventario",
+      "turno": "Matutino",
+      "area": "Almacén e Insumos",
+      "activo": true,
+      "image": "https://cdn-icons-png.flaticon.com/512/4140/4140045.png"
+    },
+    {
+      "id": 7,
+      "username": "lucia.ramos",
+      "password": "lucia.ramospass",
+      "firstName": "Lucía",
+      "lastName": "Ramos",
+      "role": "inventario",
+      "turno": "Vespertino",
+      "area": "Control de Porciones",
+      "activo": false,
+      "image": "https://cdn-icons-png.flaticon.com/512/4140/4140039.png"
+    }
+  ]
+}

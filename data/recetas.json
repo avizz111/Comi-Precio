@@ -1,0 +1,2090 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "title": "Enchiladas Mineras Tradicionales",
+      "price": 95.0,
+      "stock": 20,
+      "category": "Platillos Fuertes",
+      "tiempo": "40 min",
+      "dificultad": "Media",
+      "description": "Tortillas de maíz pasadas por salsa de chile guajillo, rellenas de queso ranchero y acompañadas de papas y zanahorias doradas.",
+      "image": "https://live.staticflickr.com/6044/6324595480_142d82a2a4_b.jpg",
+      "ingredientes": [
+        "12 tortillas de maíz",
+        "6 chiles guajillo sin semillas",
+        "250 g de queso ranchero desmoronado",
+        "2 papas y 2 zanahorias en cubos",
+        "Lechuga, crema y salsa verde al gusto"
+      ],
+      "preparacion": [
+        "Hierve y licúa los chiles guajillo con ajo, comino y sal hasta obtener una salsa tersa.",
+        "Dora ligeramente los cubos de papa y zanahoria y sazónalos.",
+        "Pasa cada tortilla por la salsa caliente, fríela brevemente, rellena con queso y sirve con la verdura."
+      ],
+      "imageSource": "https://www.flickr.com/photos/58067336@N00/6324595480",
+      "imageCredit": "marthax",
+      "imageLicense": "CC BY-SA 2.0",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+    },
+    {
+      "id": 2,
+      "title": "Guacamaya Leonesa Especial",
+      "price": 55.0,
+      "stock": 35,
+      "category": "Antojitos",
+      "tiempo": "20 min",
+      "dificultad": "Fácil",
+      "description": "Clásico bolillo crujiente relleno de chicharrón de cerdo, cueritos en vinagre, jitomate, cebolla y salsa picante.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Mexican_torta_sandwich.jpg/1280px-Mexican_torta_sandwich.jpg",
+      "ingredientes": [
+        "1 bolillo o telera fresca",
+        "120 g de chicharrón crujiente",
+        "100 g de cueritos picados",
+        "Jitomate, cebolla y cilantro finamente picados",
+        "Salsa roja o verde al gusto"
+      ],
+      "preparacion": [
+        "Abre el bolillo sin separar por completo y retira un poco de migajón si lo deseas.",
+        "Rellena con chicharrón y cueritos en abundancia.",
+        "Agrega la verdura picada y baña con salsa al gusto antes de servir."
+      ],
+      "imageSource": "https://commons.wikimedia.org/w/index.php?curid=87152664",
+      "imageCredit": "Jj saezdeo",
+      "imageLicense": "CC BY-SA 4.0",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+      "id": 3,
+      "title": "Tacos de Arrachera al Carbón",
+      "price": 135.0,
+      "stock": 18,
+      "category": "Cortes",
+      "tiempo": "35 min",
+      "dificultad": "Media",
+      "description": "Arrachera marinada asada al punto, servida en tortillas de maíz con cebolla asada, guacamole y limón.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Tacos_de_arrachera.jpg/1280px-Tacos_de_arrachera.jpg",
+      "ingredientes": [
+        "400 g de arrachera de res",
+        "8 tortillas de maíz",
+        "1 aguacate maduro para guacamole",
+        "2 cebollitas cambray y limones",
+        "Sal, pimienta y jugo de naranja"
+      ],
+      "preparacion": [
+        "Marina la arrachera con jugo de naranja, sal y pimienta durante 20 minutos.",
+        "Ásala en parrilla o sartén caliente hasta lograr el término deseado y córtala en tiras.",
+        "Sirve en tortillas calientes con guacamole, cebollitas y limón."
+      ],
+      "imageSource": "https://commons.wikimedia.org/w/index.php?curid=37280938",
+      "imageCredit": "Padaguan",
+      "imageLicense": "CC BY-SA 4.0",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+      "id": 4,
+      "title": "Chilaquiles Verdes con Pollo",
+      "price": 88.0,
+      "stock": 24,
+      "category": "Desayunos",
+      "tiempo": "25 min",
+      "dificultad": "Fácil",
+      "description": "Totopos crujientes bañados en salsa verde casera con pollo deshebrado, crema, queso fresco y cebolla morada.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Chilaquiles_verdes_con_pollo.jpg",
+      "ingredientes": [
+        "200 g de totopos de maíz",
+        "5 tomates verdes y 2 chiles serranos",
+        "150 g de pechuga de pollo deshebrada",
+        "Crema, queso fresco y aros de cebolla",
+        "Cilantro fresco"
+      ],
+      "preparacion": [
+        "Cuece los tomates y chiles y licúalos con ajo y cilantro; sazona en un sartén.",
+        "Incorpora los totopos justo antes de servir para conservar su textura.",
+        "Acompaña con pollo deshebrado, crema, queso y cebolla."
+      ],
+      "imageSource": "https://commons.wikimedia.org/w/index.php?curid=105581982",
+      "imageCredit": "Engirare",
+      "imageLicense": "CC BY-SA 4.0",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+      "id": 5,
+      "title": "Flan Napolitano Casero",
+      "price": 48.0,
+      "stock": 16,
+      "category": "Postres",
+      "tiempo": "60 min",
+      "dificultad": "Media",
+      "description": "Postre cremoso horneado a baño María con cubierta de caramelo dorado y toque de vainilla.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Flan_Napolitano%2C_Restaurante_Kinich%2C_Izamal%2C_Yucatan%2C_Mexico.jpg/1280px-Flan_Napolitano%2C_Restaurante_Kinich%2C_Izamal%2C_Yucatan%2C_Mexico.jpg",
+      "ingredientes": [
+        "1 lata de leche condensada",
+        "1 lata de leche evaporada",
+        "4 huevos enteros",
+        "1 cucharada de extracto de vainilla",
+        "120 g de azúcar para el caramelo"
+      ],
+      "preparacion": [
+        "Funde el azúcar en el molde hasta obtener un caramelo ámbar y cubre el fondo.",
+        "Licúa las leches, los huevos y la vainilla y vierte sobre el caramelo.",
+        "Hornea a baño María a 180 °C por unos 45 minutos, enfría y desmolda."
+      ],
+      "imageSource": "https://commons.wikimedia.org/w/index.php?curid=103518019",
+      "imageCredit": "Sharon Hahn Darlin",
+      "imageLicense": "CC BY 2.0",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    },
+    {
+      "id": 6,
+      "title": "Agua Fresca de Jamaica y Limón",
+      "price": 32.0,
+      "stock": 40,
+      "category": "Bebidas",
+      "tiempo": "15 min",
+      "dificultad": "Fácil",
+      "description": "Bebida refrescante de flor de jamaica natural con un toque cítrico de limón, servida bien fría.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/A_glass_of_hibiscus_tea_01.jpg/1280px-A_glass_of_hibiscus_tea_01.jpg",
+      "ingredientes": [
+        "80 g de flor de jamaica seca",
+        "2 litros de agua purificada",
+        "Jugo de 2 limones",
+        "Azúcar o endulzante al gusto",
+        "Hielos al gusto"
+      ],
+      "preparacion": [
+        "Hierve la flor de jamaica en medio litro de agua durante 8 minutos y cuela.",
+        "Mezcla el concentrado con el resto del agua fría, el jugo de limón y el endulzante.",
+        "Sirve con abundante hielo."
+      ],
+      "imageSource": "https://www.flickr.com/photos/189561381@N07/52181057328/",
+      "imageCredit": "claralieu",
+      "imageLicense": "CC BY 2.0",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    },
+    {
+      "id": 7,
+      "title": "Pozole rojo",
+      "price": 152,
+      "stock": 33,
+      "category": "Platillos Fuertes",
+      "tiempo": "45 min",
+      "dificultad": "Media",
+      "description": "Platillo casero preparado con maíz cacahuazintle, carne de cerdo, chile guajillo.",
+      "ingredientes": [
+        "maíz cacahuazintle",
+        "carne de cerdo",
+        "chile guajillo",
+        "rábanos y lechuga"
+      ],
+      "preparacion": [
+        "Prepara la salsa y sazona los ingredientes principales.",
+        "Cocina a fuego medio hasta que la proteína esté tierna y los sabores se integren.",
+        "Sirve caliente con la guarnición y las tortillas indicadas."
+      ],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/11/Pozole_Rojo_Mexicano.jpg",
+      "imageSource": "https://commons.wikimedia.org/w/index.php?curid=105654721",
+      "imageCredit": "Lmartinez21",
+      "imageLicense": "CC BY-SA 4.0",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+      "id": 8,
+      "title": "Mole poblano",
+      "price": 159,
+      "stock": 12,
+      "category": "Platillos Fuertes",
+      "tiempo": "45 min",
+      "dificultad": "Media",
+      "description": "Platillo casero preparado con pollo, mole poblano, caldo de pollo.",
+      "ingredientes": [
+        "pollo",
+        "mole poblano",
+        "caldo de pollo",
+        "ajonjolí y arroz"
+      ],
+      "preparacion": [
+        "Prepara la salsa y sazona los ingredientes principales.",
+        "Cocina a fuego medio hasta que la proteína esté tierna y los sabores se integren.",
+        "Sirve caliente con la guarnición y las tortillas indicadas."
+      ],
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Enchilada_with_mole_poblano_(8071572969).jpg/1280px-Enchilada_with_mole_poblano_(8071572969).jpg",
+      "imageSource": "https://commons.wikimedia.org/w/index.php?curid=80187136",
+      "imageCredit": "Ruth Hartnup",
+      "imageLicense": "CC BY 2.0",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    },
+    {
+      "id": 9,
+      "title": "Birria de res",
+      "price": 166,
+      "stock": 15,
+      "category": "Platillos Fuertes",
+      "tiempo": "45 min",
+      "dificultad": "Media",
+      "description": "Platillo casero preparado con carne de res, chiles guajillo y ancho, ajo y comino.",
+      "ingredientes": [
+        "carne de res",
+        "chiles guajillo y ancho",
+        "ajo y comino",
+        "cebolla y limón"
+      ],
+      "preparacion": [
+        "Prepara la salsa y sazona los ingredientes principales.",
+        "Cocina a fuego medio hasta que la proteína esté tierna y los sabores se integren.",
+        "Sirve caliente con la guarnición y las tortillas indicadas."
+      ],
+      "image": "https://live.staticflickr.com/65535/53847091040_f0e1091235_b.jpg",
+      "imageSource": "https://www.flickr.com/photos/38142119@N00/53847091040",
+      "imageCredit": "The Marmot",
+      "imageLicense": "CC BY 2.0",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    },
+    {
+      "id": 10,
+      "title": "Cochinita pibil",
+      "price": 173,
+      "stock": 18,
+      "category": "Platillos Fuertes",
+      "tiempo": "45 min",
+      "dificultad": "Media",
+      "description": "Platillo casero preparado con pierna de cerdo, achiote, naranja agria.",
+      "ingredientes": [
+        "pierna de cerdo",
+        "achiote",
+        "naranja agria",
+        "cebolla morada"
+      ],
+      "preparacion": [
+        "Prepara la salsa y sazona los ingredientes principales.",
+        "Cocina a fuego medio hasta que la proteína esté tierna y los sabores se integren.",
+        "Sirve caliente con la guarnición y las tortillas indicadas."
+      ],
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Cochinita_pibil_2.jpg/1280px-Cochinita_pibil_2.jpg",
+      "imageSource": "https://commons.wikimedia.org/w/index.php?curid=51463785",
+      "imageCredit": "Popo le Chien",
+      "imageLicense": "CC BY-SA 3.0",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    {
+      "id": 11,
+      "title": "Chiles en nogada",
+      "price": 180,
+      "stock": 21,
+      "category": "Platillos Fuertes",
+      "tiempo": "45 min",
+      "dificultad": "Media",
+      "description": "Platillo casero preparado con chile poblano, carne molida, manzana y pera.",
+      "ingredientes": [
+        "chile poblano",
+        "carne molida",
+        "manzana y pera",
+        "nogada y granada"
+      ],
+      "preparacion": [
+        "Prepara la salsa y sazona los ingredientes principales.",
+        "Cocina a fuego medio hasta que la proteína esté tierna y los sabores se integren.",
+        "Sirve caliente con la guarnición y las tortillas indicadas."
+      ],
+      "image": "https://live.staticflickr.com/6078/6050740300_abba147c45_b.jpg",
+      "imageSource": "https://www.flickr.com/photos/30352243@N00/6050740300",
+      "imageCredit": "Daniel Dionne",
+      "imageLicense": "CC BY-SA 2.0",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+    },
+    {
+      "id": 12,
+      "title": "Pescado a la veracruzana",
+      "price": 187,
+      "stock": 24,
+      "category": "Platillos Fuertes",
+      "tiempo": "45 min",
+      "dificultad": "Media",
+      "description": "Platillo casero preparado con filete de pescado, jitomate, aceitunas y alcaparras.",
+      "ingredientes": [
+        "filete de pescado",
+        "jitomate",
+        "aceitunas y alcaparras",
+        "cebolla y hierbas"
+      ],
+      "preparacion": [
+        "Prepara la salsa y sazona los ingredientes principales.",
+        "Cocina a fuego medio hasta que la proteína esté tierna y los sabores se integren.",
+        "Sirve caliente con la guarnición y las tortillas indicadas."
+      ],
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Veracruz_Restaurant%2C_Baton_Rouge_May_2025_-_Pescado_a_la_Veracruzana.jpg/1280px-Veracruz_Restaurant%2C_Baton_Rouge_May_2025_-_Pescado_a_la_Veracruzana.jpg",
+      "imageSource": "https://commons.wikimedia.org/w/index.php?curid=166454201",
+      "imageCredit": "Paul Lowry",
+      "imageLicense": "CC BY 2.0",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    },
+    {
+      "id": 13,
+      "title": "Pollo en mole",
+      "price": 148,
+      "stock": 27,
+      "category": "Platillos Fuertes",
+      "tiempo": "45 min",
+      "dificultad": "Media",
+      "description": "Platillo casero preparado con pollo, mole poblano, caldo.",
+      "ingredientes": [
+        "pollo",
+        "mole poblano",
+        "caldo",
+        "ajonjolí"
+      ],
+      "preparacion": [
+        "Prepara la salsa y sazona los ingredientes principales.",
+        "Cocina a fuego medio hasta que la proteína esté tierna y los sabores se integren.",
+        "Sirve caliente con la guarnición y las tortillas indicadas."
+      ],
+      "image": "https://live.staticflickr.com/4098/4914331359_b9ee9b7d29_b.jpg",
+      "imageSource": "https://www.flickr.com/photos/34917178@N08/4914331359",
+      "imageCredit": "wlayton",
+      "imageLicense": "CC BY-SA 2.0",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+    },
+    {
+      "id": 14,
+      "title": "Carne en su jugo",
+      "price": 155,
+      "stock": 30,
+      "category": "Platillos Fuertes",
+      "tiempo": "45 min",
+      "dificultad": "Media",
+      "description": "Platillo casero preparado con bistec de res, tocino, frijoles de la olla.",
+      "ingredientes": [
+        "bistec de res",
+        "tocino",
+        "frijoles de la olla",
+        "tomatillo y cilantro"
+      ],
+      "preparacion": [
+        "Prepara la salsa y sazona los ingredientes principales.",
+        "Cocina a fuego medio hasta que la proteína esté tierna y los sabores se integren.",
+        "Sirve caliente con la guarnición y las tortillas indicadas."
+      ],
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Carne_en_su_jugo_de_Kamilos_333.jpg/1280px-Carne_en_su_jugo_de_Kamilos_333.jpg",
+      "imageSource": "https://commons.wikimedia.org/w/index.php?curid=116190999",
+      "imageCredit": "ProtoplasmaKid",
+      "imageLicense": "CC BY-SA 4.0",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+      "id": 15,
+      "title": "Barbacoa de borrego",
+      "price": 162,
+      "stock": 33,
+      "category": "Platillos Fuertes",
+      "tiempo": "45 min",
+      "dificultad": "Media",
+      "description": "Platillo casero preparado con carne de borrego, chile guajillo, ajo y comino.",
+      "ingredientes": [
+        "carne de borrego",
+        "chile guajillo",
+        "ajo y comino",
+        "consomé y tortillas"
+      ],
+      "preparacion": [
+        "Prepara la salsa y sazona los ingredientes principales.",
+        "Cocina a fuego medio hasta que la proteína esté tierna y los sabores se integren.",
+        "Sirve caliente con la guarnición y las tortillas indicadas."
+      ],
+      "image": "https://live.staticflickr.com/2207/5766348667_9c38750d78_b.jpg",
+      "imageSource": "https://www.flickr.com/photos/63669472@N00/5766348667",
+      "imageCredit": "eekim",
+      "imageLicense": "CC BY 2.0",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    },
+    {
+      "id": 16,
+      "title": "Carnitas michoacanas",
+      "price": 169,
+      "stock": 12,
+      "category": "Platillos Fuertes",
+      "tiempo": "45 min",
+      "dificultad": "Media",
+      "description": "Platillo casero preparado con carne de cerdo, naranja, ajo.",
+      "ingredientes": [
+        "carne de cerdo",
+        "naranja",
+        "ajo",
+        "tortillas y salsa"
+      ],
+      "preparacion": [
+        "Prepara la salsa y sazona los ingredientes principales.",
+        "Cocina a fuego medio hasta que la proteína esté tierna y los sabores se integren.",
+        "Sirve caliente con la guarnición y las tortillas indicadas."
+      ],
+      "image": "https://live.staticflickr.com/1299/1101226167_5b9ee52073_b.jpg",
+      "imageSource": "https://www.flickr.com/photos/18244673@N00/1101226167",
+      "imageCredit": "pointnshoot",
+      "imageLicense": "CC BY 2.0",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    },
+    {
+      "id": 17,
+      "title": "Chile relleno",
+      "price": 176,
+      "stock": 15,
+      "category": "Platillos Fuertes",
+      "tiempo": "45 min",
+      "dificultad": "Media",
+      "description": "Platillo casero preparado con chile poblano, queso Oaxaca, huevo.",
+      "ingredientes": [
+        "chile poblano",
+        "queso Oaxaca",
+        "huevo",
+        "jitomate y cebolla"
+      ],
+      "preparacion": [
+        "Prepara la salsa y sazona los ingredientes principales.",
+        "Cocina a fuego medio hasta que la proteína esté tierna y los sabores se integren.",
+        "Sirve caliente con la guarnición y las tortillas indicadas."
+      ],
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Chile_relleno_Mexican_food.jpg/1280px-Chile_relleno_Mexican_food.jpg",
+      "imageSource": "https://commons.wikimedia.org/w/index.php?curid=70159626",
+      "imageCredit": "Gerardolagunes",
+      "imageLicense": "CC BY-SA 4.0",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+      "id": 18,
+      "title": "Caldo de pollo con chochoyotes",
+      "price": 183,
+      "stock": 18,
+      "category": "Platillos Fuertes",
+      "tiempo": "45 min",
+      "dificultad": "Media",
+      "description": "Platillo casero preparado con pollo, masa de maíz, calabacita y zanahoria.",
+      "ingredientes": [
+        "pollo",
+        "masa de maíz",
+        "calabacita y zanahoria",
+        "epazote"
+      ],
+      "preparacion": [
+        "Prepara la salsa y sazona los ingredientes principales.",
+        "Cocina a fuego medio hasta que la proteína esté tierna y los sabores se integren.",
+        "Sirve caliente con la guarnición y las tortillas indicadas."
+      ],
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Fonda_la_Hermanita_-_Caldo_de_Pollo_con_Chochoyotes_(49245806337).jpg/1280px-Fonda_la_Hermanita_-_Caldo_de_Pollo_con_Chochoyotes_(49245806337).jpg",
+      "imageSource": "https://commons.wikimedia.org/w/index.php?curid=91124883",
+      "imageCredit": "miheco from California, USA",
+      "imageLicense": "CC BY-SA 2.0",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+    },
+    {
+      "id": 19,
+      "title": "Tamales oaxaqueños",
+      "price": 190,
+      "stock": 21,
+      "category": "Platillos Fuertes",
+      "tiempo": "45 min",
+      "dificultad": "Media",
+      "description": "Platillo casero preparado con masa de maíz, hojas de plátano, pollo.",
+      "ingredientes": [
+        "masa de maíz",
+        "hojas de plátano",
+        "pollo",
+        "mole negro"
+      ],
+      "preparacion": [
+        "Prepara la salsa y sazona los ingredientes principales.",
+        "Cocina a fuego medio hasta que la proteína esté tierna y los sabores se integren.",
+        "Sirve caliente con la guarnición y las tortillas indicadas."
+      ],
+      "image": "https://live.staticflickr.com/139/382323189_e1c71043a4_b.jpg",
+      "imageSource": "https://www.flickr.com/photos/35034347371@N01/382323189",
+      "imageCredit": "roland",
+      "imageLicense": "CC BY 2.0",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    },
+    {
+      "id": 20,
+      "title": "Tacos al pastor",
+      "price": 62,
+      "stock": 24,
+      "category": "Antojitos",
+      "tiempo": "25 min",
+      "dificultad": "Fácil",
+      "description": "Antojito mexicano preparado con carne de cerdo adobada, tortillas de maíz, piña.",
+      "ingredientes": [
+        "carne de cerdo adobada",
+        "tortillas de maíz",
+        "piña",
+        "cebolla y cilantro"
+      ],
+      "preparacion": [
+        "Prepara y cocina el relleno; calienta o forma la base de maíz.",
+        "Arma el antojito y dóralo en comal o sartén.",
+        "Termina con sus salsas y guarniciones y sirve recién hecho."
+      ],
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/01_Tacos_al_Pastor.jpg/1280px-01_Tacos_al_Pastor.jpg",
+      "imageSource": "https://commons.wikimedia.org/w/index.php?curid=32052588",
+      "imageCredit": "William Neuheisel",
+      "imageLicense": "CC BY 2.0",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    },
+    {
+      "id": 21,
+      "title": "Quesadillas de queso",
+      "price": 69,
+      "stock": 27,
+      "category": "Antojitos",
+      "tiempo": "25 min",
+      "dificultad": "Fácil",
+      "description": "Antojito mexicano preparado con tortillas de maíz, queso Oaxaca, epazote.",
+      "ingredientes": [
+        "tortillas de maíz",
+        "queso Oaxaca",
+        "epazote",
+        "salsa verde"
+      ],
+      "preparacion": [
+        "Prepara y cocina el relleno; calienta o forma la base de maíz.",
+        "Arma el antojito y dóralo en comal o sartén.",
+        "Termina con sus salsas y guarniciones y sirve recién hecho."
+      ],
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Quesadillas_Mexican_Food_Levelland_Texas_20260503_163832_(1).jpg/1280px-Quesadillas_Mexican_Food_Levelland_Texas_20260503_163832_(1).jpg",
+      "imageSource": "https://commons.wikimedia.org/w/index.php?curid=191154845",
+      "imageCredit": "Gerardolagunes",
+      "imageLicense": "CC0 1.0",
+      "imageLicenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en/"
+    },
+    {
+      "id": 22,
+      "title": "Sopes mexicanos",
+      "price": 76,
+      "stock": 30,
+      "category": "Antojitos",
+      "tiempo": "25 min",
+      "dificultad": "Fácil",
+      "description": "Antojito mexicano preparado con masa de maíz, frijoles refritos, lechuga.",
+      "ingredientes": [
+        "masa de maíz",
+        "frijoles refritos",
+        "lechuga",
+        "crema y queso"
+      ],
+      "preparacion": [
+        "Prepara y cocina el relleno; calienta o forma la base de maíz.",
+        "Arma el antojito y dóralo en comal o sartén.",
+        "Termina con sus salsas y guarniciones y sirve recién hecho."
+      ],
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Sopes_gorditas_memelas_mexican_food.jpg/1280px-Sopes_gorditas_memelas_mexican_food.jpg",
+      "imageSource": "https://commons.wikimedia.org/w/index.php?curid=69838621",
+      "imageCredit": "Gerardolagunes",
+      "imageLicense": "CC BY-SA 3.0",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    {
+      "id": 23,
+      "title": "Gorditas de chicharrón",
+      "price": 83,
+      "stock": 33,
+      "category": "Antojitos",
+      "tiempo": "25 min",
+      "dificultad": "Fácil",
+      "description": "Antojito mexicano preparado con masa de maíz, chicharrón prensado, salsa roja.",
+      "ingredientes": [
+        "masa de maíz",
+        "chicharrón prensado",
+        "salsa roja",
+        "lechuga y queso"
+      ],
+      "preparacion": [
+        "Prepara y cocina el relleno; calienta o forma la base de maíz.",
+        "Arma el antojito y dóralo en comal o sartén.",
+        "Termina con sus salsas y guarniciones y sirve recién hecho."
+      ],
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Gordita_of_chicharron_with_salsa.jpg/1280px-Gordita_of_chicharron_with_salsa.jpg",
+      "imageSource": "https://commons.wikimedia.org/w/index.php?curid=83549568",
+      "imageCredit": "Daniela Magallán Ramírez",
+      "imageLicense": "CC BY-SA 4.0",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+      "id": 24,
+      "title": "Tacos de birria",
+      "price": 90,
+      "stock": 12,
+      "category": "Antojitos",
+      "tiempo": "25 min",
+      "dificultad": "Fácil",
+      "description": "Antojito mexicano preparado con birria de res, tortillas de maíz, cebolla y cilantro.",
+      "ingredientes": [
+        "birria de res",
+        "tortillas de maíz",
+        "cebolla y cilantro",
+        "consomé"
+      ],
+      "preparacion": [
+        "Prepara y cocina el relleno; calienta o forma la base de maíz.",
+        "Arma el antojito y dóralo en comal o sartén.",
+        "Termina con sus salsas y guarniciones y sirve recién hecho."
+      ],
+      "image": "https://live.staticflickr.com/3264/2754659744_daa9dd26a7_b.jpg",
+      "imageSource": "https://www.flickr.com/photos/35034346243@N01/2754659744",
+      "imageCredit": "stu_spivack",
+      "imageLicense": "CC BY-SA 2.0",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+    },
+    {
+      "id": 25,
+      "title": "Tostadas de pollo",
+      "price": 97,
+      "stock": 15,
+      "category": "Antojitos",
+      "tiempo": "25 min",
+      "dificultad": "Fácil",
+      "description": "Antojito mexicano preparado con tostadas de maíz, pollo deshebrado, frijoles refritos.",
+      "ingredientes": [
+        "tostadas de maíz",
+        "pollo deshebrado",
+        "frijoles refritos",
+        "lechuga, crema y queso"
+      ],
+      "preparacion": [
+        "Prepara y cocina el relleno; calienta o forma la base de maíz.",
+        "Arma el antojito y dóralo en comal o sartén.",
+        "Termina con sus salsas y guarniciones y sirve recién hecho."
+      ],
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/New_Orleans_Feb_2018_Panchitas_Tostadas_de_Pollo.jpg/1280px-New_Orleans_Feb_2018_Panchitas_Tostadas_de_Pollo.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:New_Orleans_Feb_2018_Panchitas_Tostadas_de_Pollo.jpg",
+      "imageCredit": "Infrogmation of New Orleans",
+      "imageLicense": "CC BY-SA 4.0",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+      "id": 26,
+      "title": "Pambazos",
+      "price": 58,
+      "stock": 18,
+      "category": "Antojitos",
+      "tiempo": "25 min",
+      "dificultad": "Fácil",
+      "description": "Antojito mexicano preparado con pan pambazo, papas con chorizo, salsa de guajillo.",
+      "ingredientes": [
+        "pan pambazo",
+        "papas con chorizo",
+        "salsa de guajillo",
+        "lechuga y crema"
+      ],
+      "preparacion": [
+        "Prepara y cocina el relleno; calienta o forma la base de maíz.",
+        "Arma el antojito y dóralo en comal o sartén.",
+        "Termina con sus salsas y guarniciones y sirve recién hecho."
+      ],
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Torta_enchilada%2C_Pambazo_estilo_CDMX.jpg/1280px-Torta_enchilada%2C_Pambazo_estilo_CDMX.jpg",
+      "imageSource": "https://commons.wikimedia.org/w/index.php?curid=105186444",
+      "imageCredit": "Kelpgreen.D",
+      "imageLicense": "CC BY-SA 4.0",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+      "id": 27,
+      "title": "Huaraches mexicanos",
+      "price": 65,
+      "stock": 21,
+      "category": "Antojitos",
+      "tiempo": "25 min",
+      "dificultad": "Fácil",
+      "description": "Antojito mexicano preparado con masa de maíz, frijoles, nopales.",
+      "ingredientes": [
+        "masa de maíz",
+        "frijoles",
+        "nopales",
+        "queso y salsa"
+      ],
+      "preparacion": [
+        "Prepara y cocina el relleno; calienta o forma la base de maíz.",
+        "Arma el antojito y dóralo en comal o sartén.",
+        "Termina con sus salsas y guarniciones y sirve recién hecho."
+      ],
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Sopes_y_Huaraches.jpg/1280px-Sopes_y_Huaraches.jpg",
+      "imageSource": "https://commons.wikimedia.org/w/index.php?curid=43610958",
+      "imageCredit": "Daani tru",
+      "imageLicense": "CC BY-SA 4.0",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+      "id": 28,
+      "title": "Elote preparado",
+      "price": 72,
+      "stock": 24,
+      "category": "Antojitos",
+      "tiempo": "25 min",
+      "dificultad": "Fácil",
+      "description": "Antojito mexicano preparado con elote, mayonesa, queso cotija.",
+      "ingredientes": [
+        "elote",
+        "mayonesa",
+        "queso cotija",
+        "limón y chile en polvo"
+      ],
+      "preparacion": [
+        "Prepara y cocina el relleno; calienta o forma la base de maíz.",
+        "Arma el antojito y dóralo en comal o sartén.",
+        "Termina con sus salsas y guarniciones y sirve recién hecho."
+      ],
+      "image": "https://live.staticflickr.com/2852/9714751744_d72a0223d2_b.jpg",
+      "imageSource": "https://www.flickr.com/photos/90155432@N02/9714751744",
+      "imageCredit": "Thriving Vegetarian",
+      "imageLicense": "CC BY 2.0",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    },
+    {
+      "id": 29,
+      "title": "Tacos dorados de pollo",
+      "price": 79,
+      "stock": 27,
+      "category": "Antojitos",
+      "tiempo": "25 min",
+      "dificultad": "Fácil",
+      "description": "Antojito mexicano preparado con tortillas de maíz, pollo deshebrado, lechuga.",
+      "ingredientes": [
+        "tortillas de maíz",
+        "pollo deshebrado",
+        "lechuga",
+        "crema y salsa"
+      ],
+      "preparacion": [
+        "Prepara y cocina el relleno; calienta o forma la base de maíz.",
+        "Arma el antojito y dóralo en comal o sartén.",
+        "Termina con sus salsas y guarniciones y sirve recién hecho."
+      ],
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Tacos_dorados_de_pollo_-_PotzolCano.jpg/1280px-Tacos_dorados_de_pollo_-_PotzolCano.jpg",
+      "imageSource": "https://commons.wikimedia.org/w/index.php?curid=123323239",
+      "imageCredit": "Yissele",
+      "imageLicense": "CC BY-SA 4.0",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+      "id": 30,
+      "title": "Tamales verdes",
+      "price": 86,
+      "stock": 30,
+      "category": "Antojitos",
+      "tiempo": "25 min",
+      "dificultad": "Fácil",
+      "description": "Antojito mexicano preparado con masa de maíz, pollo, tomatillo.",
+      "ingredientes": [
+        "masa de maíz",
+        "pollo",
+        "tomatillo",
+        "hojas de maíz"
+      ],
+      "preparacion": [
+        "Prepara y cocina el relleno; calienta o forma la base de maíz.",
+        "Arma el antojito y dóralo en comal o sartén.",
+        "Termina con sus salsas y guarniciones y sirve recién hecho."
+      ],
+      "image": "https://live.staticflickr.com/2708/4328604309_18d5e9712d_b.jpg",
+      "imageSource": "https://www.flickr.com/photos/13275668@N07/4328604309",
+      "imageCredit": "El Gran Dee",
+      "imageLicense": "CC BY 2.0",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    },
+    {
+      "id": 31,
+      "title": "Torta ahogada",
+      "price": 93,
+      "stock": 33,
+      "category": "Antojitos",
+      "tiempo": "25 min",
+      "dificultad": "Fácil",
+      "description": "Antojito mexicano preparado con birote salado, carnitas, jitomate.",
+      "ingredientes": [
+        "birote salado",
+        "carnitas",
+        "jitomate",
+        "chile de árbol y cebolla"
+      ],
+      "preparacion": [
+        "Prepara y cocina el relleno; calienta o forma la base de maíz.",
+        "Arma el antojito y dóralo en comal o sartén.",
+        "Termina con sus salsas y guarniciones y sirve recién hecho."
+      ],
+      "image": "https://live.staticflickr.com/2156/2173131821_7255654e4e_b.jpg",
+      "imageSource": "https://www.flickr.com/photos/13275668@N07/2173131821",
+      "imageCredit": "El Gran Dee",
+      "imageLicense": "CC BY 2.0",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    },
+    {
+      "id": 32,
+      "title": "Rib eye a la parrilla",
+      "price": 227,
+      "stock": 12,
+      "category": "Cortes",
+      "tiempo": "35 min",
+      "dificultad": "Media",
+      "description": "Corte preparado al momento con corte rib eye, sal de grano, pimienta negra.",
+      "ingredientes": [
+        "corte rib eye",
+        "sal de grano",
+        "pimienta negra",
+        "papas y verduras"
+      ],
+      "preparacion": [
+        "Sazona la carne por ambos lados con sal y pimienta.",
+        "Ásala a la parrilla al término deseado y déjala reposar antes de cortar.",
+        "Acompaña con verduras o papas asadas."
+      ],
+      "image": "https://live.staticflickr.com/1105/798712484_92d6ba4b81_b.jpg",
+      "imageSource": "https://www.flickr.com/photos/10559879@N00/798712484",
+      "imageCredit": "avlxyz",
+      "imageLicense": "CC BY-SA 2.0",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+    },
+    {
+      "id": 33,
+      "title": "New York steak",
+      "price": 234,
+      "stock": 15,
+      "category": "Cortes",
+      "tiempo": "35 min",
+      "dificultad": "Media",
+      "description": "Corte preparado al momento con corte New York, sal de grano, pimienta.",
+      "ingredientes": [
+        "corte New York",
+        "sal de grano",
+        "pimienta",
+        "mantequilla y romero"
+      ],
+      "preparacion": [
+        "Sazona la carne por ambos lados con sal y pimienta.",
+        "Ásala a la parrilla al término deseado y déjala reposar antes de cortar.",
+        "Acompaña con verduras o papas asadas."
+      ],
+      "image": "https://live.staticflickr.com/7006/6698245213_c7f99289c0_b.jpg",
+      "imageSource": "https://www.flickr.com/photos/12198857@N00/6698245213",
+      "imageCredit": "_BuBBy_",
+      "imageLicense": "CC BY 2.0",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    },
+    {
+      "id": 34,
+      "title": "T-bone steak",
+      "price": 241,
+      "stock": 18,
+      "category": "Cortes",
+      "tiempo": "35 min",
+      "dificultad": "Media",
+      "description": "Corte preparado al momento con corte T-bone, sal y pimienta, ajo.",
+      "ingredientes": [
+        "corte T-bone",
+        "sal y pimienta",
+        "ajo",
+        "verduras asadas"
+      ],
+      "preparacion": [
+        "Sazona la carne por ambos lados con sal y pimienta.",
+        "Ásala a la parrilla al término deseado y déjala reposar antes de cortar.",
+        "Acompaña con verduras o papas asadas."
+      ],
+      "image": "https://live.staticflickr.com/4115/4756528036_e89c65ec6b_b.jpg",
+      "imageSource": "https://www.flickr.com/photos/12198857@N00/4756528036",
+      "imageCredit": "_BuBBy_",
+      "imageLicense": "CC BY-SA 2.0",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+    },
+    {
+      "id": 35,
+      "title": "Picaña asada",
+      "price": 248,
+      "stock": 21,
+      "category": "Cortes",
+      "tiempo": "35 min",
+      "dificultad": "Media",
+      "description": "Corte preparado al momento con picaña de res, sal de grano, ajo.",
+      "ingredientes": [
+        "picaña de res",
+        "sal de grano",
+        "ajo",
+        "papas cambray"
+      ],
+      "preparacion": [
+        "Sazona la carne por ambos lados con sal y pimienta.",
+        "Ásala a la parrilla al término deseado y déjala reposar antes de cortar.",
+        "Acompaña con verduras o papas asadas."
+      ],
+      "image": "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9zdGF0aWMvaW1hZ2Uvd2Vic2l0ZS8yMDIyLTA0L2xyL2ZmNjkzMS1pbWFnZS1rd3Z4NDg3ci5qcGc.jpg",
+      "imageSource": "https://www.rawpixel.com/image/5919181/image-public-domain-food-free",
+      "imageCredit": "Unknown",
+      "imageLicense": "CC0 1.0",
+      "imageLicenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "id": 36,
+      "title": "Filete mignon",
+      "price": 255,
+      "stock": 24,
+      "category": "Cortes",
+      "tiempo": "35 min",
+      "dificultad": "Media",
+      "description": "Corte preparado al momento con medallones de res, champiñones, mantequilla.",
+      "ingredientes": [
+        "medallones de res",
+        "champiñones",
+        "mantequilla",
+        "pimienta y romero"
+      ],
+      "preparacion": [
+        "Sazona la carne por ambos lados con sal y pimienta.",
+        "Ásala a la parrilla al término deseado y déjala reposar antes de cortar.",
+        "Acompaña con verduras o papas asadas."
+      ],
+      "image": "https://live.staticflickr.com/8295/8014603378_9ecda31e7b_b.jpg",
+      "imageSource": "https://www.flickr.com/photos/87537074@N03/8014603378",
+      "imageCredit": "promoterest",
+      "imageLicense": "CC BY 2.0",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    },
+    {
+      "id": 37,
+      "title": "Porterhouse steak",
+      "price": 262,
+      "stock": 27,
+      "category": "Cortes",
+      "tiempo": "35 min",
+      "dificultad": "Media",
+      "description": "Corte preparado al momento con corte porterhouse, sal de grano, pimienta.",
+      "ingredientes": [
+        "corte porterhouse",
+        "sal de grano",
+        "pimienta",
+        "ensalada fresca"
+      ],
+      "preparacion": [
+        "Sazona la carne por ambos lados con sal y pimienta.",
+        "Ásala a la parrilla al término deseado y déjala reposar antes de cortar.",
+        "Acompaña con verduras o papas asadas."
+      ],
+      "image": "https://live.staticflickr.com/5238/7066567093_13a7f33105_b.jpg",
+      "imageSource": "https://www.flickr.com/photos/69745777@N00/7066567093",
+      "imageCredit": "uberculture",
+      "imageLicense": "CC BY 2.0",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    },
+    {
+      "id": 38,
+      "title": "Tomahawk steak",
+      "price": 223,
+      "stock": 30,
+      "category": "Cortes",
+      "tiempo": "35 min",
+      "dificultad": "Media",
+      "description": "Corte preparado al momento con corte tomahawk, sal de grano, ajo.",
+      "ingredientes": [
+        "corte tomahawk",
+        "sal de grano",
+        "ajo",
+        "mantequilla y hierbas"
+      ],
+      "preparacion": [
+        "Sazona la carne por ambos lados con sal y pimienta.",
+        "Ásala a la parrilla al término deseado y déjala reposar antes de cortar.",
+        "Acompaña con verduras o papas asadas."
+      ],
+      "image": "https://live.staticflickr.com/65535/53504234542_6249d2ef5e_b.jpg",
+      "imageSource": "https://www.flickr.com/photos/59398780@N00/53504234542",
+      "imageCredit": "Joetography LLC",
+      "imageLicense": "CC BY-SA 2.0",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+    },
+    {
+      "id": 39,
+      "title": "Sirloin a la parrilla",
+      "price": 230,
+      "stock": 33,
+      "category": "Cortes",
+      "tiempo": "35 min",
+      "dificultad": "Media",
+      "description": "Corte preparado al momento con sirloin de res, sal y pimienta, ajo.",
+      "ingredientes": [
+        "sirloin de res",
+        "sal y pimienta",
+        "ajo",
+        "verduras de temporada"
+      ],
+      "preparacion": [
+        "Sazona la carne por ambos lados con sal y pimienta.",
+        "Ásala a la parrilla al término deseado y déjala reposar antes de cortar.",
+        "Acompaña con verduras o papas asadas."
+      ],
+      "image": "https://live.staticflickr.com/5218/5383969209_2c6d33f02b_b.jpg",
+      "imageSource": "https://www.flickr.com/photos/31018257@N00/5383969209",
+      "imageCredit": "Diego3336",
+      "imageLicense": "CC BY 2.0",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    },
+    {
+      "id": 40,
+      "title": "Churrasco",
+      "price": 237,
+      "stock": 12,
+      "category": "Cortes",
+      "tiempo": "35 min",
+      "dificultad": "Media",
+      "description": "Corte preparado al momento con bistec de res, ajo, limón.",
+      "ingredientes": [
+        "bistec de res",
+        "ajo",
+        "limón",
+        "chimichurri"
+      ],
+      "preparacion": [
+        "Sazona la carne por ambos lados con sal y pimienta.",
+        "Ásala a la parrilla al término deseado y déjala reposar antes de cortar.",
+        "Acompaña con verduras o papas asadas."
+      ],
+      "image": "https://live.staticflickr.com/3130/2681960705_5f89aa1fa9_b.jpg",
+      "imageSource": "https://www.flickr.com/photos/22662305@N04/2681960705",
+      "imageCredit": "jlastras",
+      "imageLicense": "CC BY 2.0",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    },
+    {
+      "id": 41,
+      "title": "Fajitas de res",
+      "price": 244,
+      "stock": 15,
+      "category": "Cortes",
+      "tiempo": "35 min",
+      "dificultad": "Media",
+      "description": "Corte preparado al momento con bistec de res en tiras, pimiento morrón, cebolla.",
+      "ingredientes": [
+        "bistec de res en tiras",
+        "pimiento morrón",
+        "cebolla",
+        "tortillas de harina"
+      ],
+      "preparacion": [
+        "Sazona la carne por ambos lados con sal y pimienta.",
+        "Ásala a la parrilla al término deseado y déjala reposar antes de cortar.",
+        "Acompaña con verduras o papas asadas."
+      ],
+      "image": "https://live.staticflickr.com/3736/9145803424_ef33829b6b_b.jpg",
+      "imageSource": "https://www.flickr.com/photos/7927684@N03/9145803424",
+      "imageCredit": "jeffreyw",
+      "imageLicense": "CC BY 2.0",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    },
+    {
+      "id": 42,
+      "title": "Costilla de res a la parrilla",
+      "price": 251,
+      "stock": 18,
+      "category": "Cortes",
+      "tiempo": "35 min",
+      "dificultad": "Media",
+      "description": "Corte preparado al momento con costillas de res, salsa BBQ, pimienta.",
+      "ingredientes": [
+        "costillas de res",
+        "salsa BBQ",
+        "pimienta",
+        "papas asadas"
+      ],
+      "preparacion": [
+        "Sazona la carne por ambos lados con sal y pimienta.",
+        "Ásala a la parrilla al término deseado y déjala reposar antes de cortar.",
+        "Acompaña con verduras o papas asadas."
+      ],
+      "image": "https://live.staticflickr.com/5216/5383968797_e033225605_b.jpg",
+      "imageSource": "https://www.flickr.com/photos/31018257@N00/5383968797",
+      "imageCredit": "Diego3336",
+      "imageLicense": "CC BY 2.0",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    },
+    {
+      "id": 43,
+      "title": "Cowboy steak",
+      "price": 258,
+      "stock": 21,
+      "category": "Cortes",
+      "tiempo": "35 min",
+      "dificultad": "Media",
+      "description": "Corte preparado al momento con corte cowboy de res, sal de grano, pimienta.",
+      "ingredientes": [
+        "corte cowboy de res",
+        "sal de grano",
+        "pimienta",
+        "mantequilla y hierbas"
+      ],
+      "preparacion": [
+        "Sazona la carne por ambos lados con sal y pimienta.",
+        "Ásala a la parrilla al término deseado y déjala reposar antes de cortar.",
+        "Acompaña con verduras o papas asadas."
+      ],
+      "image": "https://live.staticflickr.com/3529/3939826682_705d96752d_b.jpg",
+      "imageSource": "https://www.flickr.com/photos/10563720@N03/3939826682",
+      "imageCredit": "AndYaDontStop",
+      "imageLicense": "CC BY 2.0",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    },
+    {
+      "id": 44,
+      "title": "Huevos rancheros",
+      "price": 89,
+      "stock": 24,
+      "category": "Desayunos",
+      "tiempo": "25 min",
+      "dificultad": "Fácil",
+      "description": "Desayuno preparado con huevos, tortillas de maíz, salsa ranchera.",
+      "ingredientes": [
+        "huevos",
+        "tortillas de maíz",
+        "salsa ranchera",
+        "frijoles refritos"
+      ],
+      "preparacion": [
+        "Prepara la salsa o los acompañamientos y calienta el pan o las tortillas.",
+        "Cocina los huevos o arma la preparación hasta que esté lista.",
+        "Sirve caliente con sus guarniciones."
+      ],
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Huevos_rancheros_con_salsa.jpg/1280px-Huevos_rancheros_con_salsa.jpg",
+      "imageSource": "https://commons.wikimedia.org/w/index.php?curid=7815717",
+      "imageCredit": "Hippietrail at English Wikipedia",
+      "imageLicense": "CC BY 3.0",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by/3.0/"
+    },
+    {
+      "id": 45,
+      "title": "Huevos divorciados",
+      "price": 96,
+      "stock": 27,
+      "category": "Desayunos",
+      "tiempo": "25 min",
+      "dificultad": "Fácil",
+      "description": "Desayuno preparado con huevos, salsa roja, salsa verde.",
+      "ingredientes": [
+        "huevos",
+        "salsa roja",
+        "salsa verde",
+        "frijoles y tortillas"
+      ],
+      "preparacion": [
+        "Prepara la salsa o los acompañamientos y calienta el pan o las tortillas.",
+        "Cocina los huevos o arma la preparación hasta que esté lista.",
+        "Sirve caliente con sus guarniciones."
+      ],
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Huevos_divorciados.jpg/1280px-Huevos_divorciados.jpg",
+      "imageSource": "https://commons.wikimedia.org/w/index.php?curid=142199390",
+      "imageCredit": "Pequeño mar",
+      "imageLicense": "CC BY-SA 4.0",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+      "id": 46,
+      "title": "Huevos a la mexicana",
+      "price": 103,
+      "stock": 30,
+      "category": "Desayunos",
+      "tiempo": "25 min",
+      "dificultad": "Fácil",
+      "description": "Desayuno preparado con huevos, jitomate, cebolla.",
+      "ingredientes": [
+        "huevos",
+        "jitomate",
+        "cebolla",
+        "chile serrano"
+      ],
+      "preparacion": [
+        "Prepara la salsa o los acompañamientos y calienta el pan o las tortillas.",
+        "Cocina los huevos o arma la preparación hasta que esté lista.",
+        "Sirve caliente con sus guarniciones."
+      ],
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Huevos_a_la_mexicana.jpg/1280px-Huevos_a_la_mexicana.jpg",
+      "imageSource": "https://commons.wikimedia.org/w/index.php?curid=106512862",
+      "imageCredit": "SergioSP1980",
+      "imageLicense": "CC BY-SA 4.0",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+      "id": 47,
+      "title": "Molletes mexicanos",
+      "price": 110,
+      "stock": 33,
+      "category": "Desayunos",
+      "tiempo": "25 min",
+      "dificultad": "Fácil",
+      "description": "Desayuno preparado con bolillo, frijoles refritos, queso manchego.",
+      "ingredientes": [
+        "bolillo",
+        "frijoles refritos",
+        "queso manchego",
+        "pico de gallo"
+      ],
+      "preparacion": [
+        "Prepara la salsa o los acompañamientos y calienta el pan o las tortillas.",
+        "Cocina los huevos o arma la preparación hasta que esté lista.",
+        "Sirve caliente con sus guarniciones."
+      ],
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Molletes_mexicanos.jpg/1280px-Molletes_mexicanos.jpg",
+      "imageSource": "https://commons.wikimedia.org/w/index.php?curid=42599910",
+      "imageCredit": "Locker233",
+      "imageLicense": "CC BY-SA 4.0",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+      "id": 48,
+      "title": "Chilaquiles rojos",
+      "price": 117,
+      "stock": 12,
+      "category": "Desayunos",
+      "tiempo": "25 min",
+      "dificultad": "Fácil",
+      "description": "Desayuno preparado con totopos de maíz, salsa roja, pollo.",
+      "ingredientes": [
+        "totopos de maíz",
+        "salsa roja",
+        "pollo",
+        "crema y queso"
+      ],
+      "preparacion": [
+        "Prepara la salsa o los acompañamientos y calienta el pan o las tortillas.",
+        "Cocina los huevos o arma la preparación hasta que esté lista.",
+        "Sirve caliente con sus guarniciones."
+      ],
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Chilaquiles_rojos_con_pollo.jpg/1280px-Chilaquiles_rojos_con_pollo.jpg",
+      "imageSource": "https://commons.wikimedia.org/w/index.php?curid=106135871",
+      "imageCredit": "Mafer Tangerine (María Fernanda Rojas Suárez)",
+      "imageLicense": "CC BY-SA 4.0",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+      "id": 49,
+      "title": "Omelette de champiñones",
+      "price": 124,
+      "stock": 15,
+      "category": "Desayunos",
+      "tiempo": "25 min",
+      "dificultad": "Fácil",
+      "description": "Desayuno preparado con huevos, champiñones, queso.",
+      "ingredientes": [
+        "huevos",
+        "champiñones",
+        "queso",
+        "mantequilla"
+      ],
+      "preparacion": [
+        "Prepara la salsa o los acompañamientos y calienta el pan o las tortillas.",
+        "Cocina los huevos o arma la preparación hasta que esté lista.",
+        "Sirve caliente con sus guarniciones."
+      ],
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Mushroom_Omelette_-_Breakfast_At_Tiffany%27s_Brighton.jpg/1280px-Mushroom_Omelette_-_Breakfast_At_Tiffany%27s_Brighton.jpg",
+      "imageSource": "https://commons.wikimedia.org/w/index.php?curid=130368832",
+      "imageCredit": "Andy Li",
+      "imageLicense": "CC0 1.0",
+      "imageLicenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en/"
+    },
+    {
+      "id": 50,
+      "title": "Enfrijoladas",
+      "price": 85,
+      "stock": 18,
+      "category": "Desayunos",
+      "tiempo": "25 min",
+      "dificultad": "Fácil",
+      "description": "Desayuno preparado con tortillas de maíz, frijoles negros, queso fresco.",
+      "ingredientes": [
+        "tortillas de maíz",
+        "frijoles negros",
+        "queso fresco",
+        "crema y cebolla"
+      ],
+      "preparacion": [
+        "Prepara la salsa o los acompañamientos y calienta el pan o las tortillas.",
+        "Cocina los huevos o arma la preparación hasta que esté lista.",
+        "Sirve caliente con sus guarniciones."
+      ],
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Desayuno_Veracruzano.jpg/1280px-Desayuno_Veracruzano.jpg",
+      "imageSource": "https://commons.wikimedia.org/w/index.php?curid=105639039",
+      "imageCredit": "SofiTrini",
+      "imageLicense": "CC BY-SA 4.0",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+      "id": 51,
+      "title": "Enchiladas rojas",
+      "price": 92,
+      "stock": 21,
+      "category": "Desayunos",
+      "tiempo": "25 min",
+      "dificultad": "Fácil",
+      "description": "Desayuno preparado con tortillas de maíz, pollo deshebrado, chile guajillo.",
+      "ingredientes": [
+        "tortillas de maíz",
+        "pollo deshebrado",
+        "chile guajillo",
+        "queso y crema"
+      ],
+      "preparacion": [
+        "Prepara la salsa o los acompañamientos y calienta el pan o las tortillas.",
+        "Cocina los huevos o arma la preparación hasta que esté lista.",
+        "Sirve caliente con sus guarniciones."
+      ],
+      "image": "https://live.staticflickr.com/65535/51890108866_f4f5eaa756_b.jpg",
+      "imageSource": "https://www.flickr.com/photos/13612227@N02/51890108866",
+      "imageCredit": "Dana L. Brown",
+      "imageLicense": "CC BY-SA 2.0",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+    },
+    {
+      "id": 52,
+      "title": "Hotcakes con fruta",
+      "price": 99,
+      "stock": 24,
+      "category": "Desayunos",
+      "tiempo": "25 min",
+      "dificultad": "Fácil",
+      "description": "Desayuno preparado con harina, huevo y leche, fresas.",
+      "ingredientes": [
+        "harina",
+        "huevo y leche",
+        "fresas",
+        "miel de maple"
+      ],
+      "preparacion": [
+        "Prepara la salsa o los acompañamientos y calienta el pan o las tortillas.",
+        "Cocina los huevos o arma la preparación hasta que esté lista.",
+        "Sirve caliente con sus guarniciones."
+      ],
+      "image": "https://live.staticflickr.com/4105/5076305927_c8b3c62a68_b.jpg",
+      "imageSource": "https://www.flickr.com/photos/72949902@N00/5076305927",
+      "imageCredit": "TheCulinaryGeek",
+      "imageLicense": "CC BY 2.0",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    },
+    {
+      "id": 53,
+      "title": "Waffles con fruta",
+      "price": 106,
+      "stock": 27,
+      "category": "Desayunos",
+      "tiempo": "25 min",
+      "dificultad": "Fácil",
+      "description": "Desayuno preparado con harina, huevo y leche, frutos rojos.",
+      "ingredientes": [
+        "harina",
+        "huevo y leche",
+        "frutos rojos",
+        "miel"
+      ],
+      "preparacion": [
+        "Prepara la salsa o los acompañamientos y calienta el pan o las tortillas.",
+        "Cocina los huevos o arma la preparación hasta que esté lista.",
+        "Sirve caliente con sus guarniciones."
+      ],
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Li%C3%A8ge_waffles_with_berries.jpg/1280px-Li%C3%A8ge_waffles_with_berries.jpg",
+      "imageSource": "https://commons.wikimedia.org/w/index.php?curid=3762871",
+      "imageCredit": "Parkerman & Christie",
+      "imageLicense": "CC BY 2.0",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    },
+    {
+      "id": 54,
+      "title": "Pan francés con fruta",
+      "price": 113,
+      "stock": 30,
+      "category": "Desayunos",
+      "tiempo": "25 min",
+      "dificultad": "Fácil",
+      "description": "Desayuno preparado con pan brioche, huevo y leche, canela.",
+      "ingredientes": [
+        "pan brioche",
+        "huevo y leche",
+        "canela",
+        "fruta fresca"
+      ],
+      "preparacion": [
+        "Prepara la salsa o los acompañamientos y calienta el pan o las tortillas.",
+        "Cocina los huevos o arma la preparación hasta que esté lista.",
+        "Sirve caliente con sus guarniciones."
+      ],
+      "image": "https://live.staticflickr.com/2357/2123938252_8939b5b970_b.jpg",
+      "imageSource": "https://www.flickr.com/photos/10559879@N00/2123938252",
+      "imageCredit": "avlxyz",
+      "imageLicense": "CC BY-SA 2.0",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+    },
+    {
+      "id": 55,
+      "title": "Enchiladas suizas",
+      "price": 120,
+      "stock": 33,
+      "category": "Desayunos",
+      "tiempo": "25 min",
+      "dificultad": "Fácil",
+      "description": "Desayuno preparado con tortillas de maíz, pollo, salsa verde cremosa.",
+      "ingredientes": [
+        "tortillas de maíz",
+        "pollo",
+        "salsa verde cremosa",
+        "queso gratinado"
+      ],
+      "preparacion": [
+        "Prepara la salsa o los acompañamientos y calienta el pan o las tortillas.",
+        "Cocina los huevos o arma la preparación hasta que esté lista.",
+        "Sirve caliente con sus guarniciones."
+      ],
+      "image": "https://live.staticflickr.com/4019/5121843581_f1ceb52f9c_b.jpg",
+      "imageSource": "https://www.flickr.com/photos/75432287@N00/5121843581",
+      "imageCredit": "dunham_1",
+      "imageLicense": "CC BY 2.0",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    },
+    {
+      "id": 56,
+      "title": "Pastel tres leches",
+      "price": 59,
+      "stock": 12,
+      "category": "Postres",
+      "tiempo": "45 min",
+      "dificultad": "Media",
+      "description": "Postre preparado con bizcocho, leche evaporada, leche condensada.",
+      "ingredientes": [
+        "bizcocho",
+        "leche evaporada",
+        "leche condensada",
+        "crema batida"
+      ],
+      "preparacion": [
+        "Mezcla los ingredientes y prepara la masa, crema o base.",
+        "Hornea, fríe o enfría hasta obtener la textura indicada.",
+        "Deja reposar y sirve con su cobertura o decoración."
+      ],
+      "image": "https://live.staticflickr.com/1279/750498387_359939c3e4_b.jpg",
+      "imageSource": "https://www.flickr.com/photos/44124372247@N01/750498387",
+      "imageCredit": "objectfox",
+      "imageLicense": "CC BY 2.0",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    },
+    {
+      "id": 57,
+      "title": "Churros con azúcar y canela",
+      "price": 66,
+      "stock": 15,
+      "category": "Postres",
+      "tiempo": "45 min",
+      "dificultad": "Media",
+      "description": "Postre preparado con harina, agua y mantequilla, azúcar.",
+      "ingredientes": [
+        "harina",
+        "agua y mantequilla",
+        "azúcar",
+        "canela"
+      ],
+      "preparacion": [
+        "Mezcla los ingredientes y prepara la masa, crema o base.",
+        "Hornea, fríe o enfría hasta obtener la textura indicada.",
+        "Deja reposar y sirve con su cobertura o decoración."
+      ],
+      "image": "https://live.staticflickr.com/2717/4044394714_e9fdf75d33_b.jpg",
+      "imageSource": "https://www.flickr.com/photos/32870650@N08/4044394714",
+      "imageCredit": "Dana Moos",
+      "imageLicense": "CC BY 2.0",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    },
+    {
+      "id": 58,
+      "title": "Arroz con leche",
+      "price": 73,
+      "stock": 18,
+      "category": "Postres",
+      "tiempo": "45 min",
+      "dificultad": "Media",
+      "description": "Postre preparado con arroz, leche, canela.",
+      "ingredientes": [
+        "arroz",
+        "leche",
+        "canela",
+        "azúcar y vainilla"
+      ],
+      "preparacion": [
+        "Mezcla los ingredientes y prepara la masa, crema o base.",
+        "Hornea, fríe o enfría hasta obtener la textura indicada.",
+        "Deja reposar y sirve con su cobertura o decoración."
+      ],
+      "image": "https://live.staticflickr.com/7277/6973790316_b655132aa9_b.jpg",
+      "imageSource": "https://www.flickr.com/photos/35022955@N06/6973790316",
+      "imageCredit": "Lablascovegmenu",
+      "imageLicense": "CC BY 2.0",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    },
+    {
+      "id": 59,
+      "title": "Pastel de chocolate",
+      "price": 80,
+      "stock": 21,
+      "category": "Postres",
+      "tiempo": "45 min",
+      "dificultad": "Media",
+      "description": "Postre preparado con chocolate oscuro, harina, huevo y mantequilla.",
+      "ingredientes": [
+        "chocolate oscuro",
+        "harina",
+        "huevo y mantequilla",
+        "crema"
+      ],
+      "preparacion": [
+        "Mezcla los ingredientes y prepara la masa, crema o base.",
+        "Hornea, fríe o enfría hasta obtener la textura indicada.",
+        "Deja reposar y sirve con su cobertura o decoración."
+      ],
+      "image": "https://live.staticflickr.com/2796/4222665114_55479411a9_b.jpg",
+      "imageSource": "https://www.flickr.com/photos/87542849@N00/4222665114",
+      "imageCredit": "kimberlykv",
+      "imageLicense": "CC BY 2.0",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    },
+    {
+      "id": 60,
+      "title": "Cheesecake de frutos rojos",
+      "price": 87,
+      "stock": 24,
+      "category": "Postres",
+      "tiempo": "45 min",
+      "dificultad": "Media",
+      "description": "Postre preparado con queso crema, galletas, frutos rojos.",
+      "ingredientes": [
+        "queso crema",
+        "galletas",
+        "frutos rojos",
+        "crema y azúcar"
+      ],
+      "preparacion": [
+        "Mezcla los ingredientes y prepara la masa, crema o base.",
+        "Hornea, fríe o enfría hasta obtener la textura indicada.",
+        "Deja reposar y sirve con su cobertura o decoración."
+      ],
+      "image": "https://live.staticflickr.com/7350/9580027312_66b8398360_b.jpg",
+      "imageSource": "https://www.flickr.com/photos/95142644@N00/9580027312",
+      "imageCredit": "Ruth and Dave",
+      "imageLicense": "CC BY 2.0",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    },
+    {
+      "id": 61,
+      "title": "Pay de limón",
+      "price": 94,
+      "stock": 27,
+      "category": "Postres",
+      "tiempo": "45 min",
+      "dificultad": "Media",
+      "description": "Postre preparado con jugo de limón, leche condensada, galletas.",
+      "ingredientes": [
+        "jugo de limón",
+        "leche condensada",
+        "galletas",
+        "crema"
+      ],
+      "preparacion": [
+        "Mezcla los ingredientes y prepara la masa, crema o base.",
+        "Hornea, fríe o enfría hasta obtener la textura indicada.",
+        "Deja reposar y sirve con su cobertura o decoración."
+      ],
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Key_lime_pie_slice_with_birthday_candle.jpg/1280px-Key_lime_pie_slice_with_birthday_candle.jpg",
+      "imageSource": "https://commons.wikimedia.org/w/index.php?curid=167846434",
+      "imageCredit": "RandomKatze",
+      "imageLicense": "CC0 1.0",
+      "imageLicenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+    },
+    {
+      "id": 62,
+      "title": "Pastel de zanahoria",
+      "price": 55,
+      "stock": 30,
+      "category": "Postres",
+      "tiempo": "45 min",
+      "dificultad": "Media",
+      "description": "Postre preparado con zanahoria, harina, nuez.",
+      "ingredientes": [
+        "zanahoria",
+        "harina",
+        "nuez",
+        "betún de queso crema"
+      ],
+      "preparacion": [
+        "Mezcla los ingredientes y prepara la masa, crema o base.",
+        "Hornea, fríe o enfría hasta obtener la textura indicada.",
+        "Deja reposar y sirve con su cobertura o decoración."
+      ],
+      "image": "https://live.staticflickr.com/8504/8294262811_fd78113096_b.jpg",
+      "imageSource": "https://www.flickr.com/photos/95142644@N00/8294262811",
+      "imageCredit": "Ruth and Dave",
+      "imageLicense": "CC BY 2.0",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    },
+    {
+      "id": 63,
+      "title": "Brownies de chocolate",
+      "price": 62,
+      "stock": 33,
+      "category": "Postres",
+      "tiempo": "45 min",
+      "dificultad": "Media",
+      "description": "Postre preparado con chocolate, mantequilla, huevo.",
+      "ingredientes": [
+        "chocolate",
+        "mantequilla",
+        "huevo",
+        "nuez y azúcar"
+      ],
+      "preparacion": [
+        "Mezcla los ingredientes y prepara la masa, crema o base.",
+        "Hornea, fríe o enfría hasta obtener la textura indicada.",
+        "Deja reposar y sirve con su cobertura o decoración."
+      ],
+      "image": "https://live.staticflickr.com/7434/12323351504_a61b656967_b.jpg",
+      "imageSource": "https://www.flickr.com/photos/7927684@N03/12323351504",
+      "imageCredit": "jeffreyw",
+      "imageLicense": "CC BY 2.0",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    },
+    {
+      "id": 64,
+      "title": "Donas glaseadas",
+      "price": 69,
+      "stock": 12,
+      "category": "Postres",
+      "tiempo": "45 min",
+      "dificultad": "Media",
+      "description": "Postre preparado con harina, levadura, leche.",
+      "ingredientes": [
+        "harina",
+        "levadura",
+        "leche",
+        "glaseado de azúcar"
+      ],
+      "preparacion": [
+        "Mezcla los ingredientes y prepara la masa, crema o base.",
+        "Hornea, fríe o enfría hasta obtener la textura indicada.",
+        "Deja reposar y sirve con su cobertura o decoración."
+      ],
+      "image": "https://live.staticflickr.com/3430/3225805845_3248848520_b.jpg",
+      "imageSource": "https://www.flickr.com/photos/19959624@N04/3225805845",
+      "imageCredit": "tommy.chheng",
+      "imageLicense": "CC BY 2.0",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    },
+    {
+      "id": 65,
+      "title": "Capirotada",
+      "price": 76,
+      "stock": 15,
+      "category": "Postres",
+      "tiempo": "45 min",
+      "dificultad": "Media",
+      "description": "Postre preparado con bolillo, piloncillo, canela y clavo.",
+      "ingredientes": [
+        "bolillo",
+        "piloncillo",
+        "canela y clavo",
+        "pasas y queso"
+      ],
+      "preparacion": [
+        "Mezcla los ingredientes y prepara la masa, crema o base.",
+        "Hornea, fríe o enfría hasta obtener la textura indicada.",
+        "Deja reposar y sirve con su cobertura o decoración."
+      ],
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Capirotada%2C_Postre.jpg/1280px-Capirotada%2C_Postre.jpg",
+      "imageSource": "https://commons.wikimedia.org/w/index.php?curid=115750973",
+      "imageCredit": "Alejandro Lugo",
+      "imageLicense": "CC BY-SA 4.0",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+      "id": 66,
+      "title": "Macarrones de coco",
+      "price": 83,
+      "stock": 18,
+      "category": "Postres",
+      "tiempo": "45 min",
+      "dificultad": "Media",
+      "description": "Postre preparado con coco rallado, claras de huevo, azúcar.",
+      "ingredientes": [
+        "coco rallado",
+        "claras de huevo",
+        "azúcar",
+        "vainilla"
+      ],
+      "preparacion": [
+        "Mezcla los ingredientes y prepara la masa, crema o base.",
+        "Hornea, fríe o enfría hasta obtener la textura indicada.",
+        "Deja reposar y sirve con su cobertura o decoración."
+      ],
+      "image": "https://live.staticflickr.com/3548/3396616123_d6c98fb550_b.jpg",
+      "imageSource": "https://www.flickr.com/photos/21001756@N06/3396616123",
+      "imageCredit": "Stacy Spensley",
+      "imageLicense": "CC BY 2.0",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    },
+    {
+      "id": 67,
+      "title": "Conchas dulces",
+      "price": 90,
+      "stock": 21,
+      "category": "Postres",
+      "tiempo": "45 min",
+      "dificultad": "Media",
+      "description": "Postre preparado con harina, levadura, leche.",
+      "ingredientes": [
+        "harina",
+        "levadura",
+        "leche",
+        "cobertura de azúcar"
+      ],
+      "preparacion": [
+        "Mezcla los ingredientes y prepara la masa, crema o base.",
+        "Hornea, fríe o enfría hasta obtener la textura indicada.",
+        "Deja reposar y sirve con su cobertura o decoración."
+      ],
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Agregados_a_la_gastronom%C3%ADa_mexicana%2C_sincretismo_05%2C_conchas.jpg/1280px-Agregados_a_la_gastronom%C3%ADa_mexicana%2C_sincretismo_05%2C_conchas.jpg",
+      "imageSource": "https://commons.wikimedia.org/w/index.php?curid=106169434",
+      "imageCredit": "Petrvs III",
+      "imageLicense": "CC BY-SA 4.0",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+      "id": 68,
+      "title": "Agua de horchata",
+      "price": 39,
+      "stock": 24,
+      "category": "Bebidas",
+      "tiempo": "12 min",
+      "dificultad": "Fácil",
+      "description": "Bebida preparada con arroz, canela, agua.",
+      "ingredientes": [
+        "arroz",
+        "canela",
+        "agua",
+        "leche y azúcar"
+      ],
+      "preparacion": [
+        "Mezcla o licúa los ingredientes según la preparación.",
+        "Ajusta el dulzor y la temperatura al gusto.",
+        "Sirve fría con hielo o caliente, según corresponda."
+      ],
+      "image": "https://live.staticflickr.com/2313/1767567930_5e009ef0aa_b.jpg",
+      "imageSource": "https://www.flickr.com/photos/52793838@N00/1767567930",
+      "imageCredit": "zerethv",
+      "imageLicense": "CC BY 2.0",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    },
+    {
+      "id": 69,
+      "title": "Limonada natural",
+      "price": 46,
+      "stock": 27,
+      "category": "Bebidas",
+      "tiempo": "12 min",
+      "dificultad": "Fácil",
+      "description": "Bebida preparada con limones, agua, azúcar.",
+      "ingredientes": [
+        "limones",
+        "agua",
+        "azúcar",
+        "hielo"
+      ],
+      "preparacion": [
+        "Mezcla o licúa los ingredientes según la preparación.",
+        "Ajusta el dulzor y la temperatura al gusto.",
+        "Sirve fría con hielo o caliente, según corresponda."
+      ],
+      "image": "https://live.staticflickr.com/3898/15150427048_c883593b2c_b.jpg",
+      "imageSource": "https://www.flickr.com/photos/44941176@N05/15150427048",
+      "imageCredit": "Lucíola Correia",
+      "imageLicense": "CC BY 2.0",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    },
+    {
+      "id": 70,
+      "title": "Agua de pepino con limón",
+      "price": 53,
+      "stock": 30,
+      "category": "Bebidas",
+      "tiempo": "12 min",
+      "dificultad": "Fácil",
+      "description": "Bebida preparada con pepino, limón, agua.",
+      "ingredientes": [
+        "pepino",
+        "limón",
+        "agua",
+        "hielo y menta"
+      ],
+      "preparacion": [
+        "Mezcla o licúa los ingredientes según la preparación.",
+        "Ajusta el dulzor y la temperatura al gusto.",
+        "Sirve fría con hielo o caliente, según corresponda."
+      ],
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Chale_cold_brew%2C_cucumber_lime_agua_fresca_(35130144095).jpg/1280px-Chale_cold_brew%2C_cucumber_lime_agua_fresca_(35130144095).jpg",
+      "imageSource": "https://commons.wikimedia.org/w/index.php?curid=73962548",
+      "imageCredit": "T.Tseng",
+      "imageLicense": "CC BY 2.0",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    },
+    {
+      "id": 71,
+      "title": "Agua de melón",
+      "price": 60,
+      "stock": 33,
+      "category": "Bebidas",
+      "tiempo": "12 min",
+      "dificultad": "Fácil",
+      "description": "Bebida preparada con melón, agua, azúcar.",
+      "ingredientes": [
+        "melón",
+        "agua",
+        "azúcar",
+        "hielo"
+      ],
+      "preparacion": [
+        "Mezcla o licúa los ingredientes según la preparación.",
+        "Ajusta el dulzor y la temperatura al gusto.",
+        "Sirve fría con hielo o caliente, según corresponda."
+      ],
+      "image": "https://live.staticflickr.com/8811/17239009895_8872e0b95a_b.jpg",
+      "imageSource": "https://www.flickr.com/photos/68147320@N02/17239009895",
+      "imageCredit": "T.Tseng",
+      "imageLicense": "CC BY 2.0",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    },
+    {
+      "id": 72,
+      "title": "Agua de piña",
+      "price": 67,
+      "stock": 12,
+      "category": "Bebidas",
+      "tiempo": "12 min",
+      "dificultad": "Fácil",
+      "description": "Bebida preparada con piña fresca, agua, azúcar.",
+      "ingredientes": [
+        "piña fresca",
+        "agua",
+        "azúcar",
+        "hielo"
+      ],
+      "preparacion": [
+        "Mezcla o licúa los ingredientes según la preparación.",
+        "Ajusta el dulzor y la temperatura al gusto.",
+        "Sirve fría con hielo o caliente, según corresponda."
+      ],
+      "image": "https://live.staticflickr.com/8060/28502301424_6078eb357e_b.jpg",
+      "imageSource": "https://www.flickr.com/photos/68147320@N02/28502301424",
+      "imageCredit": "T.Tseng",
+      "imageLicense": "CC BY 2.0",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    },
+    {
+      "id": 73,
+      "title": "Licuado de mango",
+      "price": 74,
+      "stock": 15,
+      "category": "Bebidas",
+      "tiempo": "12 min",
+      "dificultad": "Fácil",
+      "description": "Bebida preparada con mango maduro, leche, vainilla.",
+      "ingredientes": [
+        "mango maduro",
+        "leche",
+        "vainilla",
+        "hielo"
+      ],
+      "preparacion": [
+        "Pela y trocea el mango maduro.",
+        "Licúa con leche, vainilla y hielo hasta que quede cremoso.",
+        "Sirve frío de inmediato."
+      ],
+      "image": "https://live.staticflickr.com/2525/3939990857_cdb4e6dc49_b.jpg",
+      "imageSource": "https://www.flickr.com/photos/34331065@N06/3939990857",
+      "imageCredit": "Varin Tsai",
+      "imageLicense": "CC BY 2.0",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    },
+    {
+      "id": 74,
+      "title": "Agua de sandía",
+      "price": 35,
+      "stock": 18,
+      "category": "Bebidas",
+      "tiempo": "12 min",
+      "dificultad": "Fácil",
+      "description": "Bebida preparada con sandía, agua, limón.",
+      "ingredientes": [
+        "sandía",
+        "agua",
+        "limón",
+        "hielo"
+      ],
+      "preparacion": [
+        "Mezcla o licúa los ingredientes según la preparación.",
+        "Ajusta el dulzor y la temperatura al gusto.",
+        "Sirve fría con hielo o caliente, según corresponda."
+      ],
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Agua_fresca_de_sand%C3%ADa_(14355283017).jpg/1280px-Agua_fresca_de_sand%C3%ADa_(14355283017).jpg",
+      "imageSource": "https://commons.wikimedia.org/w/index.php?curid=43273963",
+      "imageCredit": "Joy",
+      "imageLicense": "CC BY 2.0",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    },
+    {
+      "id": 75,
+      "title": "Atole de vainilla",
+      "price": 42,
+      "stock": 21,
+      "category": "Bebidas",
+      "tiempo": "12 min",
+      "dificultad": "Fácil",
+      "description": "Bebida preparada con masa de maíz, leche, vainilla.",
+      "ingredientes": [
+        "masa de maíz",
+        "leche",
+        "vainilla",
+        "azúcar y canela"
+      ],
+      "preparacion": [
+        "Calienta la leche o el agua con canela y el endulzante.",
+        "Incorpora el chocolate o la masa disuelta y mueve hasta que espese.",
+        "Sirve caliente."
+      ],
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Atole.jpg/1280px-Atole.jpg",
+      "imageSource": "https://commons.wikimedia.org/w/index.php?curid=4226302",
+      "imageCredit": "ottmarliebert.com",
+      "imageLicense": "CC BY-SA 2.0",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+    },
+    {
+      "id": 76,
+      "title": "Champurrado",
+      "price": 49,
+      "stock": 24,
+      "category": "Bebidas",
+      "tiempo": "12 min",
+      "dificultad": "Fácil",
+      "description": "Bebida preparada con masa de maíz, chocolate mexicano, leche.",
+      "ingredientes": [
+        "masa de maíz",
+        "chocolate mexicano",
+        "leche",
+        "canela"
+      ],
+      "preparacion": [
+        "Calienta la leche o el agua con canela y el endulzante.",
+        "Incorpora el chocolate o la masa disuelta y mueve hasta que espese.",
+        "Sirve caliente."
+      ],
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Champurrado.jpg/1280px-Champurrado.jpg",
+      "imageSource": "https://commons.wikimedia.org/w/index.php?curid=11274257",
+      "imageCredit": "kimberlykv",
+      "imageLicense": "CC BY 2.0",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    },
+    {
+      "id": 77,
+      "title": "Chocolate caliente",
+      "price": 56,
+      "stock": 27,
+      "category": "Bebidas",
+      "tiempo": "12 min",
+      "dificultad": "Fácil",
+      "description": "Bebida preparada con leche, chocolate de mesa, canela.",
+      "ingredientes": [
+        "leche",
+        "chocolate de mesa",
+        "canela",
+        "azúcar"
+      ],
+      "preparacion": [
+        "Calienta la leche o el agua con canela y el endulzante.",
+        "Incorpora el chocolate o la masa disuelta y mueve hasta que espese.",
+        "Sirve caliente."
+      ],
+      "image": "https://live.staticflickr.com/5006/5340947675_9b7b353377_b.jpg",
+      "imageSource": "https://www.flickr.com/photos/44124370018@N01/5340947675",
+      "imageCredit": "daveynin",
+      "imageLicense": "CC BY 2.0",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    },
+    {
+      "id": 78,
+      "title": "Michelada",
+      "price": 63,
+      "stock": 30,
+      "category": "Bebidas",
+      "tiempo": "12 min",
+      "dificultad": "Fácil",
+      "description": "Bebida preparada con cerveza, limón, salsa inglesa.",
+      "ingredientes": [
+        "cerveza",
+        "limón",
+        "salsa inglesa",
+        "salsa picante y chile"
+      ],
+      "preparacion": [
+        "Escarcha el vaso con limón y sal o chile al gusto.",
+        "Agrega las salsas y el jugo de limón; incorpora la cerveza fría.",
+        "Mezcla suavemente y sirve de inmediato."
+      ],
+      "image": "https://live.staticflickr.com/2702/4480506119_44c1b1822e_b.jpg",
+      "imageSource": "https://www.flickr.com/photos/36093266@N06/4480506119",
+      "imageCredit": "Ari Helminen",
+      "imageLicense": "CC BY 2.0",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    },
+    {
+      "id": 79,
+      "title": "Jugo de naranja",
+      "price": 70,
+      "stock": 33,
+      "category": "Bebidas",
+      "tiempo": "12 min",
+      "dificultad": "Fácil",
+      "description": "Bebida preparada con naranjas frescas, hielo, agua opcional.",
+      "ingredientes": [
+        "naranjas frescas",
+        "hielo",
+        "agua opcional",
+        "azúcar opcional"
+      ],
+      "preparacion": [
+        "Mezcla o licúa los ingredientes según la preparación.",
+        "Ajusta el dulzor y la temperatura al gusto.",
+        "Sirve fría con hielo o caliente, según corresponda."
+      ],
+      "image": "https://live.staticflickr.com/8217/8394247611_97e4eaedc9_b.jpg",
+      "imageSource": "https://www.flickr.com/photos/33878790@N07/8394247611",
+      "imageCredit": "Daniel Wehner",
+      "imageLicense": "CC BY 2.0",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    },
+    {
+      "id": 80,
+      "title": "Margarita clásica",
+      "price": 77,
+      "stock": 12,
+      "category": "Bebidas",
+      "tiempo": "12 min",
+      "dificultad": "Fácil",
+      "description": "Bebida preparada con tequila, licor de naranja, jugo de limón.",
+      "ingredientes": [
+        "tequila",
+        "licor de naranja",
+        "jugo de limón",
+        "hielo y sal"
+      ],
+      "preparacion": [
+        "Escarcha el borde de una copa con limón y sal.",
+        "Agita tequila, licor de naranja, jugo de limón y hielo.",
+        "Sirve colada en la copa fría."
+      ],
+      "image": "https://live.staticflickr.com/4029/5076907896_5740feb4e4_b.jpg",
+      "imageSource": "https://www.flickr.com/photos/72949902@N00/5076907896",
+      "imageCredit": "TheCulinaryGeek",
+      "imageLicense": "CC BY 2.0",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    }
+  ]
+}
