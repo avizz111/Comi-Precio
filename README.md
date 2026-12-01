@@ -6,13 +6,13 @@ Aplicación web estática desarrollada con HTML, CSS y JavaScript vanilla para l
 
 ```text
 proyecto/
+├── index.html             # Página principal
 ├── css/
 │   └── style.css          # Estilos generales de la interfaz
 ├── data/
 │   ├── recetas.json       # Base de datos local de recetas y comidas
 │   └── usuarios.json      # Datos de usuarios y credenciales
 ├── html/
-│   ├── index.html         # Página principal
 │   ├── recetas.html       # Catálogo y detalle de recetas
 │   ├── login.html         # Inicio de sesión
 │   └── admin.html         # Panel de administración
